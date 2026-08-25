@@ -1,0 +1,10 @@
+Coloque nesta pasta as fotos com estes nomes:
+hero.jpg
+fachada.jpg
+salao.jpg
+sirlene.jpg
+trabalho-01.jpg até trabalho-06.jpg
+antes-01.jpg
+depois-01.jpg
+antes-02.jpg
+depois-02.jpg
